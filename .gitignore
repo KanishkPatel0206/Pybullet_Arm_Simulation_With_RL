@@ -1,0 +1,17 @@
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+.venv/
+
+# Training Logs & Tensorboard
+logs/
+ppo_kuka_tensorboard/
+
+# Model Checkpoints & Large Files
+checkpoints/
+*.zip
+
+# Junk / Temp folders
+New folder/

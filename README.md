@@ -2,6 +2,10 @@
 
 A physics-based **KUKA iiwa 7-DOF robotic arm** simulation trained with **PPO (Proximal Policy Optimization)** to reach randomly generated 3D targets. Built with PyBullet and Stable-Baselines3.
 
+![The robot arm and its red target in the simulator](assets/arm.png)
+
+> The trained model is not included. Run `train.py` first, then `evaluate.py`.
+
 ---
 
 ## 📋 Table of Contents

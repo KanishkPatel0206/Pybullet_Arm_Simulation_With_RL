@@ -1,4 +1,25 @@
+# Core RL stack
 gymnasium>=0.28.1
 stable-baselines3>=2.0.0
 pybullet>=3.2.5
-numpy>=1.20.0
+numpy>=1.24.0
+
+# GPU-accelerated PyTorch (CUDA 12.x – matches RTX 4050 / conda CUDA env)
+# Install via conda first for best driver compatibility:
+#   conda install pytorch torchvision torchaudio pytorch-cuda=12.1 -c pytorch -c nvidia
+# OR pip:
+torch>=2.1.0
+
+# Progress bar in SB3
+tqdm>=4.65.0
+rich>=13.0.0
+
+# ONNX export + runtime
+onnx>=1.15.0
+onnxruntime-gpu>=1.17.0   # use 'onnxruntime' if no CUDA
+
+# TensorBoard logging
+tensorboard>=2.14.0
+
+# Optional: for headless rendering on Linux servers
+# pyglet==1.5.27
